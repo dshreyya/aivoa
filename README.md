@@ -1,3 +1,3 @@
 ## 🚀 Live Demo
 
-https://ai-thisvoa-rbmh2fhd7-dshreya302-4605s-projects.vercel.app
+[🌐 Open AIVOA](https://aivoa-nmou4izsz-dshreya302-4605s-projects.vercel.app/)
