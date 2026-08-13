@@ -1,0 +1,829 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #f5f7fa;
+  color: #172033;
+}
+
+button,
+textarea {
+  font-family: inherit;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+/* TOP BAR */
+
+.topbar {
+  height: 72px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e9ef;
+  display: flex;
+  align-items: center;
+  padding: 0 32px;
+  gap: 32px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 240px;
+}
+
+.logo {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #1769e0;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.brand p {
+  margin: 2px 0 0;
+  color: #7c8798;
+  font-size: 11px;
+}
+
+.module {
+  color: #586578;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.module-dot,
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2ca56b;
+}
+
+.status {
+  font-size: 12px;
+  color: #5d6878;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* MAIN */
+
+.main-content {
+  padding: 30px 36px;
+  max-width: 1600px;
+  margin: auto;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 25px;
+}
+
+.breadcrumb {
+  margin: 0 0 7px;
+  color: #8a94a5;
+  font-size: 12px;
+}
+
+.page-header h2 {
+  margin: 0;
+  font-size: 26px;
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  margin: 7px 0 0;
+  color: #788497;
+  font-size: 13px;
+}
+
+.triage-badge {
+  padding: 9px 14px;
+  border-radius: 20px;
+  background: #fff7dc;
+  color: #956f0a;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.triage-badge span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #e5aa17;
+}
+
+/* WORKSPACE */
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(380px, 0.8fr);
+  gap: 22px;
+  align-items: start;
+}
+
+/* COMPLAINT PANEL */
+
+.complaint-panel,
+.copilot-panel {
+  background: white;
+  border: 1px solid #e4e8ee;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.panel-header {
+  padding: 22px 25px;
+  border-bottom: 1px solid #edf0f4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.panel-header h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.panel-header p {
+  margin: 5px 0 0;
+  color: #8791a0;
+  font-size: 12px;
+}
+
+.ai-badge {
+  padding: 6px 10px;
+  background: #edf5ff;
+  color: #1769e0;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.section {
+  padding: 22px 25px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.section-title {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.section-title > span {
+  color: #1769e0;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.section-title h4 {
+  margin: 0;
+  font-size: 13px;
+}
+
+.section-title p {
+  margin: 4px 0 0;
+  color: #9099a8;
+  font-size: 11px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.field {
+  margin-bottom: 15px;
+}
+
+.field label,
+.risk-item label,
+.risk-summary label {
+  display: block;
+  color: #677386;
+  font-size: 11px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.input {
+  min-height: 40px;
+  border: 1px solid #e2e7ed;
+  border-radius: 7px;
+  padding: 11px 12px;
+  font-size: 12px;
+  color: #9aa3b0;
+  background: #fafbfc;
+}
+
+.disabled {
+  color: #a6aebb;
+}
+
+.textarea {
+  min-height: 80px;
+  border: 1px solid #e2e7ed;
+  border-radius: 7px;
+  padding: 12px;
+  font-size: 12px;
+  color: #a6aebb;
+  background: #fafbfc;
+}
+
+.description-field {
+  margin-bottom: 0;
+}
+
+.commit-button {
+  width: calc(100% - 50px);
+  margin: 20px 25px;
+  padding: 13px;
+  border: 0;
+  border-radius: 8px;
+  background: #1769e0;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.commit-button:disabled {
+  background: #cdd5df;
+  cursor: not-allowed;
+}
+
+/* COPILOT */
+
+.copilot-panel {
+  position: sticky;
+  top: 20px;
+}
+
+.copilot-header {
+  height: 70px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.copilot-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: #1769e0;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+}
+
+.copilot-header h3 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.copilot-header p {
+  margin: 3px 0 0;
+  font-size: 10px;
+  color: #8b95a4;
+}
+
+.online {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #2ca56b;
+  margin-left: auto;
+}
+
+.copilot-content {
+  padding: 18px;
+}
+
+.welcome-card {
+  background: #f4f8ff;
+  border: 1px solid #e2edff;
+  border-radius: 10px;
+  padding: 18px;
+  text-align: center;
+}
+
+.sparkle {
+  font-size: 22px;
+  color: #1769e0;
+}
+
+.welcome-card h4 {
+  margin: 8px 0 6px;
+  font-size: 14px;
+}
+
+.welcome-card p {
+  margin: 0;
+  color: #778397;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.suggestions {
+  margin-top: 18px;
+}
+
+.suggestion-title {
+  margin: 0 0 9px;
+  color: #7b8798;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.suggestion {
+  width: 100%;
+  padding: 10px 12px;
+  background: white;
+  border: 1px solid #e2e7ed;
+  border-radius: 7px;
+  text-align: left;
+  margin-bottom: 7px;
+  font-size: 11px;
+  color: #4f5c70;
+  cursor: pointer;
+}
+
+.suggestion:hover {
+  border-color: #1769e0;
+  color: #1769e0;
+}
+
+.risk-card {
+  margin-top: 16px;
+  border: 1px solid #e5e9ef;
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.risk-header {
+  padding: 12px 14px;
+  background: #fafbfc;
+  border-bottom: 1px solid #edf0f4;
+  display: flex;
+  justify-content: space-between;
+}
+
+.risk-header h4 {
+  margin: 0;
+  font-size: 12px;
+}
+
+.risk-header span {
+  color: #a08a48;
+  font-size: 10px;
+}
+
+.risk-item {
+  padding: 12px 14px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.risk-item strong {
+  font-size: 12px;
+  color: #a4adba;
+  font-weight: 500;
+}
+
+.risk-summary {
+  padding: 12px 14px;
+}
+
+.risk-summary p {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #919ba9;
+}
+
+/* INPUT */
+
+.copilot-input {
+  padding: 14px;
+  border-top: 1px solid #edf0f4;
+  background: #fafbfc;
+}
+
+.copilot-input textarea {
+  width: 100%;
+  min-height: 80px;
+  resize: none;
+  border: 1px solid #dfe5ec;
+  border-radius: 8px;
+  padding: 11px;
+  outline: none;
+  font-size: 11px;
+  background: white;
+}
+
+.copilot-input textarea:focus {
+  border-color: #1769e0;
+}
+
+.input-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 9px;
+}
+
+.upload-button {
+  border: 0;
+  background: transparent;
+  color: #657286;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.send-button {
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 7px;
+  background: #1769e0;
+  color: white;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .copilot-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 650px) {
+  .topbar {
+    padding: 0 15px;
+  }
+
+  .module,
+  .status {
+    display: none;
+  }
+
+  .main-content {
+    padding: 20px 15px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* =========================================
+   PDF UPLOAD
+========================================= */
+
+.pdf-upload {
+  width: 100%;
+}
+
+.pdf-upload .upload-button {
+  width: 100%;
+}
+
+.upload-section {
+  margin-top: 18px;
+  padding: 16px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.upload-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #334155;
+  margin-bottom: 5px;
+}
+
+.upload-description {
+  font-size: 12px;
+  color: #64748b;
+  margin: 0 0 12px;
+}
+
+.uploaded-file {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #dbe3ec;
+  border-radius: 10px;
+  background: white;
+  box-sizing: border-box;
+}
+
+.file-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  background: #fee2e2;
+  color: #dc2626;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.file-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.file-info strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 12px;
+  color: #1e293b;
+}
+
+.file-info span {
+  margin-top: 3px;
+  font-size: 11px;
+  color: #64748b;
+}
+
+.remove-file {
+  border: none;
+  background: transparent;
+  color: #64748b;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.remove-file:hover {
+  color: #dc2626;
+}
+
+.upload-error {
+  margin: 8px 0 0;
+  font-size: 11px;
+  color: #dc2626;
+}
+
+/* Bottom upload area */
+
+.copilot-input .pdf-upload {
+  width: auto;
+}
+
+.copilot-input .pdf-upload .upload-button {
+  width: auto;
+}
+/* =========================================
+   NATURAL LANGUAGE COPILOT
+========================================= */
+
+.conversation {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.message {
+  padding: 11px 13px;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.user-message {
+  align-self: flex-end;
+  max-width: 88%;
+  background: #e8f0ff;
+  border: 1px solid #d4e2ff;
+}
+
+.ai-message {
+  align-self: flex-start;
+  max-width: 92%;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.message-label {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 4px;
+  color: #64748b;
+}
+
+.message-text {
+  color: #1e293b;
+  word-break: break-word;
+}
+
+.input-hint {
+  font-size: 10px;
+  color: #94a3b8;
+  margin-top: 5px;
+  margin-bottom: 6px;
+}
+
+.copilot-input textarea {
+  resize: none;
+  width: 100%;
+  box-sizing: border-box;
+}
+/* =========================================
+   REDUX / AI PROCESSING
+========================================= */
+
+.ai-processing {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 10px 0;
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.ai-processing span {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #64748b;
+  animation: aiPulse 1.2s infinite;
+}
+
+.ai-processing span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.ai-processing span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes aiPulse {
+  0%,
+  100% {
+    opacity: 0.3;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+.error-message {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #dc2626;
+  font-size: 12px;
+}
+/* =====================================================
+   LEFT SIDE RISK ASSESSMENT
+===================================================== */
+
+.complaint-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.left-risk-card {
+  width: 100%;
+  margin-top: 24px;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+}
+
+/* =====================================================
+   CHAT
+===================================================== */
+
+.chat-history {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+  overflow-y: auto;
+  max-height: 520px;
+}
+
+.chat-message {
+  padding: 12px 14px;
+  border-radius: 12px;
+  line-height: 1.5;
+}
+
+.user-message {
+  align-self: flex-end;
+  max-width: 88%;
+}
+
+.ai-message {
+  align-self: flex-start;
+  max-width: 94%;
+}
+
+.chat-label {
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  opacity: 0.7;
+}
+
+.chat-text {
+  font-size: 13px;
+  white-space: pre-wrap;
+}
+
+/* =====================================================
+   QMS BUTTON
+===================================================== */
+
+.commit-button {
+  width: 100%;
+  margin-top: 0;
+}
+
+.commit-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.page-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.new-complaint-button {
+  border: 1px solid #d8dee8;
+  background: #ffffff;
+  color: #1f2937;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.new-complaint-button:hover {
+  background: #f5f7fa;
+  border-color: #b9c2cf;
+}
+
+.new-complaint-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
