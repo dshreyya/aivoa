@@ -1,3 +1,3 @@
 ## 🚀 Live Demo
 
-[🌐 Open AIVOA](https://aivoa-nmou4izsz-dshreya302-4605s-projects.vercel.app/)
+[🌐 Open AIVOA](https://aivoa-gamma.vercel.app/)
